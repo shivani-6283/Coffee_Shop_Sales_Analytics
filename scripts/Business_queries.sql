@@ -281,20 +281,44 @@ ORDER BY
 
 -- Selected month: May
 
-SELECT TOP 10
-    MONTH(f.transaction_date) AS months,
-    p.product_type,
-    FORMAT(SUM(f.sales_amount) / 1000.0, '0.00K') AS total_sale
-FROM sale.dim_product p
-LEFT JOIN sale.fact_transaction f
-    ON f.product_id = p.product_id
-WHERE MONTH(f.transaction_date) = 5  -- (For May Month)
-GROUP BY
-    MONTH(f.transaction_date),
-    p.product_type
+WITH MonthlyProductSales AS
+(
+    SELECT
+        MONTH(f.transaction_date) AS months,
+        p.product_type,
+        SUM(f.sales_amount) AS total_sales
+    FROM sale.dim_product p
+    LEFT JOIN sale.fact_transaction f
+        ON f.product_id = p.product_id
+        WHERE MONTH(f.transaction_date) = 5  -- (For May Month)
+    GROUP BY
+        MONTH(f.transaction_date),
+        p.product_type
+),
+
+RankedProducts AS
+(
+    SELECT
+        months,
+        product_type,
+        total_sales,
+        ROW_NUMBER() OVER
+        (
+            PARTITION BY months
+            ORDER BY total_sales DESC
+        ) AS product_rank
+    FROM MonthlyProductSales
+)
+
+SELECT
+    months,
+    product_type,
+    FORMAT(total_sales / 1000.0, '0.00K') AS total_sale
+FROM RankedProducts
+WHERE product_rank <= 10
 ORDER BY
-    MONTH(f.transaction_date),
-    SUM(f.sales_amount) DESC;
+    months,
+    product_rank;
 
 -- ============================================================
 -- 9: SALES ANALYSIS BY DAY AND HOUR
