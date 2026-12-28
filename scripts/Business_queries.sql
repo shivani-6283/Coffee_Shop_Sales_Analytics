@@ -348,15 +348,17 @@ WHERE
 
 SELECT
     MONTH(transaction_date) AS months,
-    DATEPART(WEEKDAY, transaction_date) AS weeks,
+    DATENAME(WEEKDAY, transaction_date) AS weekdays,
     SUM(sales_amount) AS total_sale
 FROM sale.fact_transaction
 WHERE MONTH(transaction_date) = 5  -- (Filter For May)
 GROUP BY
     MONTH(transaction_date),
+    DATENAME(WEEKDAY, transaction_date),
     DATEPART(WEEKDAY, transaction_date)
 ORDER BY
-    1, 2;
+    1,
+    DATEPART(WEEKDAY, transaction_date);
 
 -- 9.3 SALES BY HOUR
 -- Returns sales for each hour
