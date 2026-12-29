@@ -125,11 +125,11 @@ The following diagram illustrates the star schema used for data modeling in this
 
 - **Overall Performance:**
 
-  • **Total Sales:** 709,620.09\
+  • **Total Sales:** $709,620.09\
   • **Total Orders:** 149,081\
   • **Quantity Sold:** 214,425 items
   
-- **Highest Monthly Performance:** June recorded the highest sales (**127,124.67**), orders (**26,224**), and quantity sold (**37,876**).
+- **Highest Monthly Performance:** June recorded the highest sales (**$127,124.67**), orders (**26,224**), and quantity sold (**37,876**).
 
 - **Month-over-Month Trends:**
 
@@ -146,9 +146,9 @@ The following diagram illustrates the star schema used for data modeling in this
 
 **Key Findings**
 
-- **Weekday Sales:** Weekdays generated total sales of **470,453.97**, contributing approximately **66.3%** of overall sales, peaking at **86,282.52 in June**.
+- **Weekday Sales:** Weekdays generated total sales of **$470,453.97**, contributing approximately **66.3%** of overall sales, peaking at **$86,282.52 in June**.
   
-- **Weekend Sales:** Weekends accounted for **239,166.12** in sales, representing approximately **33.7%** of total sales, peaking at **44,625.77 in May**.
+- **Weekend Sales:** Weekends accounted for **$239,166.12** in sales, representing approximately **33.7%** of total sales, peaking at **$44,625.77 in May**.
 
 - **Purchasing Trends:** Sales were consistently higher on weekdays than weekends across all six months.
 
@@ -160,7 +160,7 @@ The following diagram illustrates the star schema used for data modeling in this
 
 **Key Findings**
 
-- **Store Performance:** Hell's Kitchen was the highest-performing location, generating cumulative sales of **240,721.05**, while Lower Manhattan recorded the lowest cumulative sales of **233,996.14** across the six months.
+- **Store Performance:** Hell's Kitchen was the highest-performing location, generating cumulative sales of **$240,721.05**, while Lower Manhattan recorded the lowest cumulative sales of **$233,996.14** across the six months.
   
 - **Month-over-Month Sales Trends:** All three store locations experienced sales declines in February and April, followed by recoveries in the subsequent months.
 
@@ -176,9 +176,9 @@ The following diagram illustrates the star schema used for data modeling in this
 
 **Key Findings**
 
-- **Top-Selling Categories:** **Coffee** consistently generated the highest sales, peaking at **47.66K in June**, followed by Tea, Bakery, and Drinking Chocolate. Packaged Chocolate consistently recorded the lowest sales among all categories.
+- **Top-Selling Categories:** **Coffee** consistently generated the highest sales, peaking at **$47.66K in June**, followed by Tea, Bakery, and Drinking Chocolate. Packaged Chocolate consistently recorded the lowest sales among all categories.
   
-- **Top-Selling Products:** **Barista Espresso** was the highest revenue-generating product, peaking at **16.40K in June**, followed by Brewed Chai Tea, Hot Chocolate, and Gourmet Brewed Coffee.
+- **Top-Selling Products:** **Barista Espresso** was the highest revenue-generating product, peaking at **$16.40K in June**, followed by Brewed Chai Tea, Hot Chocolate, and Gourmet Brewed Coffee.
 
 **💡 Business Insight:** Coffee remains the primary revenue-driving category, with Barista Espresso leading individual product sales. Their consistent performance across all six months highlights strong customer demand for these offerings.
 
@@ -188,9 +188,9 @@ The following diagram illustrates the star schema used for data modeling in this
 
 **Key Findings**
 
-- **Above-Average Sales:** Several days exceeded their respective monthly averages. The highest sales were recorded on **June 21 (5,859.10)**, followed by **February 22 (5,701.20)** and **January 18 (5,664.10)**.
+- **Above-Average Sales:** Several days exceeded their respective monthly averages. The highest sales were recorded on **June 21 ($5,859.10)**, followed by **February 22 ($5,701.20)** and **January 18 ($5,664.10)**.
   
-- **Below-Average Sales:** Several days fell below their monthly averages. The lowest sales were recorded on **May 28 (2,425.80)**, followed by **March 9 (2,733.00)** and **January 28 (2,736.40)**.
+- **Below-Average Sales:** Several days fell below their monthly averages. The lowest sales were recorded on **May 28 ($2,425.80)**, followed by **March 9 ($2,733.00)** and **January 28 ($2,736.40)**.
 
 - **Daily Variations:** Sales fluctuated throughout the six months, with above- and below-average days occurring across each month.
 
@@ -202,9 +202,9 @@ The following diagram illustrates the star schema used for data modeling in this
 
 **Key Findings**
 
-- **Highest Sales by Day:** Sunday recorded the highest cumulative sales of **126.07K**, followed by Saturday (**113.10K**) and Friday (**99.83K**). Thursday recorded the lowest sales at **87.70K**.
+- **Highest Sales by Day:** Sunday recorded the highest cumulative sales of **$126.07K**, followed by Saturday (**$113.10K**) and Friday (**$99.83K**). Thursday recorded the lowest sales at **$87.70K**.
   
-- **Highest Sales by Hour:** Sales peaked at **10 AM**, generating **90.30K**, followed by 9 AM (**86.68K**) and 8 AM (**84.10K**). Sales were considerably lower during the evening, with 8 PM recording the lowest sales.
+- **Highest Sales by Hour:** Sales peaked at **10 AM**, generating **$90.30K**, followed by 9 AM (**$86.68K**) and 8 AM (**$84.10K**). Sales were considerably lower during the evening, with 8 PM recording the lowest sales.
 
 **💡 Business Insight:** Sales activity is strongest during weekends and morning hours, particularly between **8 AM and 10 AM**. Management can prioritize staffing and operational resources during these peak periods to improve customer service and manage demand efficiently.
 
